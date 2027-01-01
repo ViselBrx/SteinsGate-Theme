@@ -1,0 +1,26 @@
+{
+  "$schema": "vscode://schemas/product-icon-theme",
+  "fonts": [
+    {
+      "id": "steinsGateIcons",
+      "src": [
+        {
+          "path": "./SteinsGateProductIcons-compact-v6.woff",
+          "format": "woff"
+        }
+      ],
+      "weight": "normal",
+      "style": "normal"
+    }
+  ],
+  "iconDefinitions": {
+    "accounts-view-bar-icon": { "fontCharacter": "\\ea01" },
+    "explorer-view-icon": { "fontCharacter": "\\ea02" },
+    "extensions-view-icon": { "fontCharacter": "\\ea03" },
+    "run-view-icon": { "fontCharacter": "\\ea04" },
+    "search-view-icon": { "fontCharacter": "\\ea05" },
+    "settings-view-bar-icon": { "fontCharacter": "\\ea06" },
+    "source-control-view-icon": { "fontCharacter": "\\ea07" },
+    "timeline-view-icon": { "fontCharacter": "\\ea08" }
+  }
+}

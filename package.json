@@ -1,0 +1,311 @@
+{
+  "name": "steins-gate-extension",
+  "displayName": "Steins;Gate Extension",
+  "description": "Steins;Gate fan-made extension for IDE's.",
+  "version": "0.2.4",
+  "publisher": "ddlc-fan",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ViselBrx/SteinsGate-Theme.git"
+  },
+  "homepage": "https://github.com/ViselBrx/SteinsGate-Theme",
+  "bugs": {
+    "url": "https://github.com/ViselBrx/SteinsGate-Theme/issues"
+  },
+  "license": "MPL-2.0",
+  "icon": "Assets/icon.png",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other",
+    "Themes"
+  ],
+  "keywords": [
+    "steins-gate",
+    "steins;gate",
+    "world-line",
+    "worldline",
+    "divergence",
+    "divergence-meter",
+    "vscode-extension",
+    "visual-studio-code",
+    "anime",
+    "visual-novel",
+    "science-adventure",
+    "activity-bar",
+    "status-bar",
+    "developer-tools",
+    "coding",
+    "timeline",
+    "alpha-world-line",
+    "beta-world-line",
+    "steins-gate-world-line",
+    "sern",
+    "future-gadget-lab",
+    "editor-customization",
+    "immersive",
+    "theme",
+    "color-theme",
+    "steins-gate-okabe",
+    "rintaro-okabe",
+    "kurisu-makise",
+    "mayuri-shiina",
+    "suzuha-amane",
+    "neon",
+    "vibrant-colors",
+    "retro-futurism",
+    "2010s-internet-aesthetic",
+    "cyber-aesthetic"
+  ],
+  "main": "./out/extension.js",
+  "extensionDependencies": ["vscode.git"],
+  "l10n": "./l10n",
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Kurisu",
+        "uiTheme": "vs-dark",
+        "path": "./themes/kurisu-color-theme.json"
+      },
+      {
+        "label": "Kyouma",
+        "uiTheme": "vs-dark",
+        "path": "./themes/okabe-color-theme.json"
+      },
+      {
+        "label": "Mayushii",
+        "uiTheme": "vs-dark",
+        "path": "./themes/mayuri-color-theme.json"
+      },
+      {
+        "label": "Suzuha",
+        "uiTheme": "vs-dark",
+        "path": "./themes/suzuha-color-theme.json"
+      }
+    ],
+    "productIconThemes": [
+      {
+        "id": "steinsGateProductIcons",
+        "label": "%productIcons.label%",
+        "path": "./product_icons/steinsgate-product-icon-theme.json"
+      }
+    ],
+    "commands": [
+      {
+        "command": "steinsGate.showCurrentWorldLine",
+        "title": "%command.showCurrent%"
+      },
+      {
+        "command": "steinsGate.changeWorldLine",
+        "title": "%command.change%"
+      },
+      {
+        "command": "steinsGate.randomizeWorldLine",
+        "title": "%command.randomize%"
+      },
+      {
+        "command": "steinsGate.showDivergenceMeter",
+        "title": "%command.divergence%"
+      },
+      {
+        "command": "steinsGate.setDivergenceValue",
+        "title": "%command.setValue%"
+      },
+      {
+        "command": "steinsGate.changeLanguage",
+        "title": "%command.changeLanguage%"
+      },
+      {
+        "command": "steinsGate.useProductIcons",
+        "title": "%command.useProductIcons%"
+      },
+      {
+        "command": "steinsGate.sern.save",
+        "title": "SERN: Save Active File"
+      },
+      {
+        "command": "steinsGate.sern.save-all",
+        "title": "SERN: Save All Files"
+      },
+      {
+        "command": "steinsGate.sern.find",
+        "title": "SERN: Find File"
+      },
+      {
+        "command": "steinsGate.sern.ls",
+        "title": "SERN: List Workspace Files"
+      },
+      {
+        "command": "steinsGate.sern.errors",
+        "title": "SERN: Show Errors"
+      },
+      {
+        "command": "steinsGate.sern.warnings",
+        "title": "SERN: Show Warnings"
+      },
+      {
+        "command": "steinsGate.sern.unsaved",
+        "title": "SERN: Show Unsaved Files"
+      },
+      {
+        "command": "steinsGate.sern.timeline",
+        "title": "SERN: Show World Line History"
+      },
+      {
+        "command": "steinsGate.sern.info",
+        "title": "SERN: Show Workspace Info"
+      },
+      {
+        "command": "steinsGate.sern.open",
+        "title": "SERN: Open Terminal"
+      },
+      {
+        "command": "steinsGate.sern.restart",
+        "title": "SERN: Restart Terminal"
+      },
+      {
+        "command": "steinsGate.sern.clear",
+        "title": "SERN: Clear Terminal"
+      },
+      {
+        "command": "steinsGate.sern.status",
+        "title": "SERN: Show System Status"
+      },
+      {
+        "command": "steinsGate.sern.archive",
+        "title": "SERN: Show Classified Archives"
+      },
+      {
+        "command": "steinsGate.sern.messages",
+        "title": "SERN: Show Communications"
+      },
+      {
+        "command": "steinsGate.sern.worldline",
+        "title": "SERN: Check World Line"
+      },
+      {
+        "command": "steinsGate.sern.scan",
+        "title": "SERN: Scan Code"
+      },
+      {
+        "command": "steinsGate.sern.help",
+        "title": "SERN: Show Available Commands"
+      }
+    ],
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "steinsGateWorldLine",
+          "title": "%view.container%",
+          "icon": "product_icons/world-line.svg"
+        }
+      ]
+    },
+    "views": {
+      "steinsGateWorldLine": [
+        {
+          "id": "steinsGate.worldLineView",
+          "name": "%view.divergence%",
+          "type": "webview",
+          "icon": "product_icons/world-line.svg"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "%configuration.title%",
+      "properties": {
+        "steinsGate.worldLine.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "%setting.enabled%"
+        },
+        "steinsGate.language": {
+          "type": "string",
+          "enum": [
+            "auto",
+            "en",
+            "pt-br",
+            "es"
+          ],
+          "enumDescriptions": [
+            "%setting.language.auto%",
+            "%setting.language.en%",
+            "%setting.language.ptbr%",
+            "%setting.language.es%"
+          ],
+          "default": "auto",
+          "description": "%setting.language%"
+        },
+        "steinsGate.worldLine.randomizeOnStartup": {
+          "type": "boolean",
+          "default": true,
+          "description": "%setting.randomizeOnStartup%"
+        },
+        "steinsGate.worldLine.fixedWorldLine": {
+          "type": "string",
+          "enum": [
+            "",
+            "alpha",
+            "beta",
+            "steinsGate"
+          ],
+          "default": "",
+          "description": "%setting.fixedWorldLine%"
+        },
+        "steinsGate.divergence.showInStatusBar": {
+          "type": "boolean",
+          "default": true,
+          "description": "%setting.showInStatusBar%"
+        },
+        "steinsGate.divergence.showNotifications": {
+          "type": "boolean",
+          "default": true,
+          "description": "%setting.showNotifications%"
+        },
+        "steinsGate.divergence.customAlphaValue": {
+          "type": "number",
+          "default": 1.130205,
+          "minimum": 0,
+          "maximum": 999.999999,
+          "description": "%setting.alphaValue%"
+        },
+        "steinsGate.divergence.customBetaValue": {
+          "type": "number",
+          "default": 2.615074,
+          "minimum": 0,
+          "maximum": 999.999999,
+          "description": "%setting.betaValue%"
+        },
+        "sernTerminal.animations.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Animações da SERN Terminal."
+        },
+        "sernTerminal.animations.glitchEffects": {
+          "type": "boolean",
+          "default": true,
+          "description": "Efeitos de glitch."
+        },
+        "sernTerminal.events.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Anomalias temporais aleatórias."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@types/vscode": "^1.85.0",
+    "typescript": "^5.3.3"
+  }
+}
