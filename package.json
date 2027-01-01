@@ -2,7 +2,7 @@
   "name": "steins-gate-extension",
   "displayName": "Steins;Gate Extension",
   "description": "Steins;Gate fan-made extension for IDE's.",
-  "version": "0.2.4",
+  "version": "0.2.5",
   "publisher": "ddlc-fan",
   "repository": {
     "type": "git",
